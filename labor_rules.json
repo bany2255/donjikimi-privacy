@@ -1,0 +1,11 @@
+{
+  "years": {
+    "2026": {
+      "pensionRate": 0.0475,
+      "healthRate": 0.03595,
+      "careRate": 0.1314,
+      "empRate": 0.009,
+      "minWage": 10320
+    }
+  }
+}
