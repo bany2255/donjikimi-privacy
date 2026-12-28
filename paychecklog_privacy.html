@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PayCheck Log — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; max-width: 760px; margin: 0 auto; padding: 28px 18px 60px; color: #0f172a; background: #f8fafc; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05); }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin: 22px 0 8px; font-size: 17px; color: #1e293b; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; }
+    p, li { font-size: 14.5px; color: #334155; }
+    .muted { color: #64748b; font-size: 13px; }
+    .lang-btn { float: right; border: 1px solid #cbd5e1; background: #fff; border-radius: 999px; padding: 6px 12px; cursor: pointer; font-weight: 700; font-size: 13px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <button type="button" class="lang-btn" id="toggleBtn">🇰🇷 한국어 보기</button>
+    <div id="enDoc">
+      <h1>Privacy Policy — PayCheck Log</h1>
+      <p class="muted">Effective Date: December 28, 2026 · Contact: bany2255@gmail.com</p>
+      <p>PayCheck Log ("the App") respects your privacy. All work shifts, pay rates, tax estimates, tips, mileage logs, and calendar notes are stored <strong>locally on your device</strong>. We do not operate proprietary cloud databases or sell personal data.</p>
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <ul>
+        <li>Workplace names, regional overtime rules, hourly rates, and shift schedules entered by you</li>
+        <li>Live punch timer timestamps and active home screen widget state</li>
+        <li>Optional reminder preferences (clock-out reminder time &amp; payday notifications)</li>
+      </ul>
+      <h2>2. Device Permissions Used</h2>
+      <ul>
+        <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Used solely to send user-requested clock-out and payday reminders locally on your device.</li>
+        <li><strong>Exact Alarms / Boot Receiver:</strong> Restores scheduled local shift and payday reminders after device restart or app update.</li>
+        <li><strong>Location / GPS:</strong> <strong>Not requested and not collected.</strong></li>
+      </ul>
+      <h2>3. Optional Advertising &amp; Google Play Billing</h2>
+      <p>If optional ads or Google Play In-App Purchases (Monthly / Annual / Lifetime Pro) are active in a release build, Google AdMob and Google Play Billing may process standard anonymized device identifiers and purchase verification tokens under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+      <h2>4. Data Backup, Export &amp; Deletion</h2>
+      <p>You can export your complete data anytime via JSON or CSV files, or erase all local records permanently using <em>Settings → Reset All Data</em> or uninstalling the App.</p>
+      <h2>5. Children's Privacy</h2>
+      <p>The App is intended for working adults and youth of legal working age and does not knowingly collect data from children under 13.</p>
+      <h2>6. Contact Us</h2>
+      <p>Questions or deletion inquiries: <strong>bany2255@gmail.com</strong></p>
+    </div>
+
+    <div id="koDoc" class="hidden">
+      <h1>개인정보처리방침 — PayCheck Log (해외판)</h1>
+      <p class="muted">시행일: 2026년 12월 28일 · 문의: bany2255@gmail.com</p>
+      <p>PayCheck Log(이하 '앱')은 사용자의 근무·급여 데이터를 <strong>별도 외부 서버에 수집·저장하지 않고 사용자 기기 내부에만 저장</strong>합니다.</p>
+      <h2>1. 기기 내 로컬 저장 정보</h2>
+      <ul>
+        <li>사용자가 직접 입력한 일터명, 시급, 세율, 출퇴근 시간, 팁, 마일리지, 메모</li>
+        <li>홈 화면 터치 위젯용 출퇴근 타이머 상태 및 최근 기록 시각</li>
+        <li>사용자 설정 알림(퇴근 잊음·급여일 알림) 정보</li>
+      </ul>
+      <h2>2. 사용 권한</h2>
+      <ul>
+        <li><strong>알림(POST_NOTIFICATIONS):</strong> 사용자가 켠 퇴근·급여일 로컬 알림 발송에만 사용</li>
+        <li><strong>재부팅 후 알람 복구:</strong> 기기 재부팅·업데이트 후 예약된 로컬 알림 유지</li>
+        <li><strong>GPS 위치 정보:</strong> <strong>수집하지 않습니다.</strong></li>
+      </ul>
+      <h2>3. 선택형 광고 및 인앱결제</h2>
+      <p>정식 출시 빌드에 Google AdMob 또는 Google Play 결제(월간·연간·평생 Pro)가 탑재될 경우, 해당 처리 정보는 Google 개인정보처리방침 기준을 따릅니다.</p>
+      <h2>4. 백업·삭제 권리</h2>
+      <p>앱 내 JSON/CSV 내보내기로 언제든 직접 백업하거나 <em>설정 → 전체 데이터 초기화</em> 및 앱 삭제로 모든 데이터를 즉시 파기할 수 있습니다.</p>
+    </div>
+  </div>
+  <script>
+    const btn = document.getElementById('toggleBtn');
+    const en = document.getElementById('enDoc');
+    const ko = document.getElementById('koDoc');
+    btn.addEventListener('click', () => {
+      const showKo = ko.classList.contains('hidden');
+      ko.classList.toggle('hidden', !showKo);
+      en.classList.toggle('hidden', showKo);
+      btn.textContent = showKo ? '🇺🇸 English' : '🇰🇷 한국어 보기';
+    });
+  </script>
+</body>
+</html>
